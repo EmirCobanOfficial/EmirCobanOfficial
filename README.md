@@ -1,29 +1,26 @@
 <h1 align="center">Hi, I'm Emir Çoban 👋</h1>
-<h3 align="center">Full-Stack Developer · C# / .NET · Node.js · React · SQL Server</h3>
+<h3 align="center">AI-First Full-Stack Developer · TypeScript / Node.js · React · Security Researcher</h3>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=EmirCobanOfficial&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views" />
-</p>
-
-<p align="center">
   <a href="https://hub.xerj.org/contributors/EmirCobanOfficial">
     <img src="https://hub.xerj.org/contributors/EmirCobanOfficial/badge.svg" alt="XERJ Corpus Hub contributor" />
   </a>
 </p>
 
 <p align="center">
-  Full-stack developer working across the whole stack — <b>C# / .NET</b> desktop applications, <b>Node.js + Express</b> back ends, <b>React</b> front ends, and <b>SQL Server</b> databases. I turn ideas into working, well-documented, deployed projects.
+  Full-stack developer shipping production code in <b>TypeScript / Node.js</b>, <b>React</b>, and desktop ecosystems using <b>AI-assisted multi-agent workflows</b> backed by automated testing, cross-model code audits, and security reviews.
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/emir-%C3%A7oban-4980532a4/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:emircobanofficial@gmail.com">
+  <a href="mailto:emircobanoffical@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="https://github.com/EmirCobanOfficial" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <a href="https://demircitenis.online" target="_blank">
+    <img src="https://img.shields.io/badge/Live%20Platform-10B981?style=for-the-badge&logo=vercel&logoColor=white" alt="Demirci Tennis" />
   </a>
 </p>
 
@@ -31,113 +28,44 @@
 
 ## 👨‍💻 About Me
 
-I work on both ends of the stack. On the **back end** I build **Node.js + Express** services and **C# / .NET** desktop applications, both backed by **SQL Server (MSSQL)**. On the **front end** I build responsive interfaces with **React** and modern **JavaScript**.
-
-- 🖥️ **Desktop + Web** — C# WinForms applications with relational databases, alongside modern web apps.
-- 🌱 I ship **real, documented projects** — several are live in production, not just demos.
-- 🛡️ I care about **clean repositories**: environment-based config, CI pipelines, branch protection, and clear docs.
-- 🎯 Readable code and interfaces that work well on every screen size.
+- 🚀 **Production-First Engineering:** I ship real systems to live users — from full-stack web platforms and real-time reservation engines to cross-platform desktop apps (macOS / Windows).
+- 🤖 **AI-First Workflow & Verification:** Daily user of **Claude Code, Codex, and Gemini (Antigravity)** in multi-agent loops (implementation → independent diff audit → automated tests → human review).
+- 🛡️ **Open-Source Security:** CVE co-reporter (`expressjs/multer`, **CVE-2026-77037**) and merged SSRF fix contributor in a **96k-star** open-source project (`odysseus`, PR #5261).
+- 🎓 **Education:** Computer Programming @ **Bursa Uludağ University** (Completed English Preparatory Year).
 
 ---
 
-## 🎓 Education
+## 🚀 Featured Work & Open-Source
 
-**Bursa Uludağ University** — Gemlik Asım Kocabıyık Vocational School
-*Computer Programming (Associate Degree)* · 2026 – 2028
-English Preparatory Year · 2025 – 2026
+| Project / Contribution | Stack | Highlights |
+|---|---|---|
+| **Orbiterm** *(Contributor)* | `Swift` `Electron` `TypeScript` `Fastify` `PostgreSQL` | Shipped 47 commits across macOS/Windows clients, API & admin panel; built server-side anti-cheat, cut hot-path CPU usage (~31% → 7% & 18.7% → 9.0%), and shipped v0.19.1 security hardening. |
+| **[Demirci Tennis Club](https://demircitenis.online/)** | `React` `Node.js` `MongoDB` `Redis` `Socket.IO` | Live club reservation & tournament platform; 60+ merged PRs gated by GitHub Actions CI and **1,100+ Jest/supertest tests**; cut mobile page weight by **87%** (11.1 MB → 1.4 MB). |
+| **Open-Source Security** | `Node.js` `Python` `AppSec` | Co-reported **CVE-2026-77037** (High, CVSS 7.5) in `expressjs/multer`; merged SSRF fix (`PR #5261`) into `odysseus-dev/odysseus` (96k★). |
+| **CourtSense** *(Meta Global AI Hackathon)* | `TypeScript` `React` `Meta SAM 3.1` `Muse Spark` | Single-camera tennis analytics with homography calibration and a fact-verified LLM coaching agent that blocks hallucinated stats. |
 
 ---
 
 ## 🛠️ Tech Stack
 
-**Languages**
-
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-**Back-End & Desktop**
-
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-![EJS](https://img.shields.io/badge/EJS-A91E50?style=for-the-badge&logo=ejs&logoColor=white)
-
-**Databases**
-
-![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-
-**Front-End**
-
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
-![Sass](https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white)
-
-**CI/CD & Version Control**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-
-> Beyond code, I follow **professional repo practices** — `.env` config, CI pipelines, branch protection, and responsive design across devices.
+**Languages:** `TypeScript` · `JavaScript` · `SQL` · `C#` · `C` · `Swift` · `Python` · `HTML5` · `CSS3`  
+**Backend & Data:** `Node.js` · `Express` · `Fastify` · `Socket.IO` · `PostgreSQL` · `SQL Server` · `MongoDB` · `Redis`  
+**Frontend & Desktop:** `React 19` · `Next.js` · `Vite` · `Tailwind CSS` · `Electron` · `.NET`  
+**AI & Verification:** `Claude Code` · `Codex` · `Gemini CLI (Antigravity)` · `Cursor` · `Jest` · `node:test` · `supertest`  
+**Infra & Security:** `Docker` · `GitHub Actions` · `nginx` · `PM2` · `Cloudflare` · `Vercel` · `OWASP Top 10` · `Linear`
 
 ---
 
-## 🚀 Featured Projects
-
-### [🎬 React Film Explorer](https://github.com/EmirCobanOfficial/react-film-explorer)
-
-A movie discovery app built with **React**, **Vite**, and **Bootstrap** that fetches live data from the TMDB API — search for movies, view details, and manage a personal watchlist with light/dark theming and a fully responsive layout.
-
-🌐 **Live demo:** [react-film-explorer.vercel.app](https://react-film-explorer.vercel.app)
-
-`React` · `Vite` · `JavaScript` · `Bootstrap` · `Responsive Design`
-
----
-
-## 🌐 Live Projects
-
-- **[Demirci Tennis Club](https://demircitenis.online/)** — Court reservations and tennis-course information for a local tennis club in Demirci.
-- **[VaultKeys](https://vaultkeys.shop/)** — An online store for digital products & license keys.
-- **[React Film Explorer](https://react-film-explorer.vercel.app)** — TMDB-powered movie discovery app.
-
----
-
-## 📊 GitHub Stats
+## 📊 GitHub Activity
 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=EmirCobanOfficial&theme=radical" alt="Emir's GitHub stats" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=EmirCobanOfficial&theme=radical" alt="Top languages" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=EmirCobanOfficial&theme=radical&utcOffset=3" alt="Productive time" />
-</p>
-
-<p align="center">
   <img src="https://streak-stats.demolab.com/?user=EmirCobanOfficial&theme=radical&hide_border=true" alt="GitHub streak" />
 </p>
-
----
-
-## 🎯 What I'm Looking For
-
-- **Full-Stack / Back-End / Front-End Developer** roles (junior / entry-level) and internships
-- Opportunities to grow while contributing to real projects
-- Teams that value clean code, learning, and collaboration
 
 ---
 
 ## 📬 Contact
 
 - 📧 **Email:** emircobanoffical@gmail.com
-- 💼 **LinkedIn:** [emir-çoban](https://www.linkedin.com/in/emir-%C3%A7oban-4980532a4/)
-
----
-
-<p align="center"><i>Thanks for visiting — feel free to explore my repositories and connect!</i></p>
+- 💼 **LinkedIn:** [linkedin.com/in/emir-çoban](https://www.linkedin.com/in/emir-%C3%A7oban-4980532a4/)
