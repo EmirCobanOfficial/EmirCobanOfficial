@@ -48,11 +48,9 @@
 
 ## 🛠️ Tech Stack
 
-**Languages:** `TypeScript` · `JavaScript` · `SQL` · `C#` · `C` · `Swift` · `Python` · `HTML5` · `CSS3`  
-**Backend & Data:** `Node.js` · `Express` · `Fastify` · `Socket.IO` · `PostgreSQL` · `SQL Server` · `MongoDB` · `Redis`  
-**Frontend & Desktop:** `React 19` · `Next.js` · `Vite` · `Tailwind CSS` · `Electron` · `.NET`  
-**AI & Verification:** `Claude Code` · `Codex` · `Gemini CLI (Antigravity)` · `Cursor` · `Jest` · `node:test` · `supertest`  
-**Infra & Security:** `Docker` · `GitHub Actions` · `nginx` · `PM2` · `Cloudflare` · `Vercel` · `OWASP Top 10` · `Linear`
+**Core:** `TypeScript` · `JavaScript` · `Node.js` · `React` · `SQL`  
+**Backend & Data:** `Express` · `PostgreSQL` · `SQL Server` · `MongoDB`  
+**AI & Tools:** `Claude Code` · `Codex` · `Antigravity` · `Git` · `GitHub Actions`
 
 ---
 
